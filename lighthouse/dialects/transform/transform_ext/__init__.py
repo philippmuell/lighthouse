@@ -61,6 +61,12 @@ from .ops.sink_normalization_past_contraction import (
     sink_normalization_past_contraction,
 )
 from .ops.move_contraction_scale_to_lhs import move_contraction_scale_to_lhs
+from .ops.attn_algebra import (
+    exp_to_exp2,
+    fold_transpose_into_matmul,
+    move_scale_to_lhs,
+    sink_normalization,
+)
 
 __all__ = [
     "REDUCTION_LOOP_ATTR_NAME",
@@ -106,6 +112,10 @@ __all__ = [
     "infer_xegpu_reduction_params",
     "match_subgraph",
     "move_contraction_scale_to_lhs",
+    "fold_transpose_into_matmul",
+    "exp_to_exp2",
+    "move_scale_to_lhs",
+    "sink_normalization",
     "move_offsets_to_subview",
     "narrow_vector_contract_operands",
     "param_cmp_eq",
